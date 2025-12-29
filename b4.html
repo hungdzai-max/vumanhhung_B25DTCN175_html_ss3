@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thông Tin Căn Cước Công Dân</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        form {
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        h2 {
+            text-align: center;
+            color: #333;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        td {
+            padding: 10px;
+            border-bottom: 1px solid #eee;
+        }
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+            color: #555;
+        }
+        input[type="text"],
+        input[type="email"],
+        input[type="date"],
+        textarea,
+        select {
+            width: 100%;
+            padding: 8px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            box-sizing: border-box;
+            font-size: 14px;
+        }
+        textarea {
+            resize: vertical;
+            min-height: 60px;
+        }
+        button {
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 14px;
+        }
+        button:hover {
+            background-color: #45a049;
+        }
+    </style>
+</head>
+<body>
+    <form>
+        <h2>Thông Tin Căn Cước Công Dân</h2>
+        <table>
+            <tr>
+                <td><label for="fullname">Họ và tên:</label></td>
+                <td><input id="fullname" type="text" placeholder="Họ và tên"></td>
+            </tr>
+            <tr>
+                <td><label for="dateofbirth">Ngày sinh:</label></td>
+                <td><input id="dateofbirth" type="date"></td>
+            </tr>
+            <tr>
+                <td><label for="gender">Giới tính:</label></td>
+                <td>
+                    <input id="genderMale" type="radio" name="gender" value="male"><label for="genderMale" style="display:inline; font-weight:normal;">Nam</label>
+                    <input id="genderFemale" type="radio" name="gender" value="female"><label for="genderFemale" style="display:inline; font-weight:normal;">Nữ</label>
+                </td>
+            </tr>
+            <tr>
+                <td><label for="idnumber">Số Căn Cước:</label></td>
+                <td><input id="idnumber" type="text"></td>
+            </tr>
+            <tr>
+                <td><label for="dateissued">Ngày cấp:</label></td>
+                <td><input id="dateissued" type="date"></td>
+            </tr>
+            <tr>
+                <td><label for="place">Nơi cấp:</label></td>
+                <td><input id="place" type="text"></td>
+            </tr>
+            <tr>
+                <td><label for="phone">Số điện thoại:</label></td>
+                <td><input id="phone" type="text"></td>
+            </tr>
+            <tr>
+                <td><label for="email">Email:</label></td>
+                <td><input id="email" type="email"></td>
+            </tr>
+            <tr>
+                <td><label for="address">Địa chỉ thường trú:</label></td>
+                <td><textarea id="address"></textarea></td>
+            </tr>
+            <tr>
+                <td><label for="tempaddress">Địa chỉ tạm trú:</label></td>
+                <td><textarea id="tempaddress"></textarea></td>
+            </tr>
+            <tr>
+                <td><label>Loại căn cước công dân:</label></td>
+                <td>
+                    <input type="radio" id="cardtypeNew" name="cardtype" value="new">
+                    <label for="cardtypeNew" style="display:inline; font-weight:normal;">Căn cước công dân mới</label>
+                    <input type="radio" id="cardtypeOld" name="cardtype" value="old">
+                    <label for="cardtypeOld" style="display:inline; font-weight:normal;">Căn cước công dân cũ</label>
+                </td>
+            </tr>
+            <tr>
+                <td><label for="dantoc">Dân tộc:</label></td>
+                <td><input id="dantoc" type="text"></td>
+            </tr>
+            <tr>
+                <td><label for="tongiao">Tôn giáo:</label></td>
+                <td><input id="tongiao" type="text"></td>
+            </tr>
+            <tr>
+                <td><label for="quoctich">Quốc tịch:</label></td>
+                <td><input id="quoctich" type="text"></td>
+            </tr>
+            <tr>
+                <td><label for="parentname">Họ và tên cha/mẹ:</label></td>
+                <td><input id="parentname" type="text"></td>
+            </tr>
+            <tr>
+                <td><label for="parentcccd">Số căn cước công dân cha/mẹ:</label></td>
+                <td><input id="parentcccd" type="text"></td>
+            </tr>
+            <tr>
+                <td><label for="tinh">Tỉnh/Thành phố:</label></td>
+                <td>
+                    <select id="tinh">
+                        <option value="">-- Chọn tỉnh/thành phố --</option>
+                        <option value="1">Phú Thọ</option>
+                        <option value="2">Ninh Bình</option>
+                        <option value="3">Hải Phòng</option>
+                        <option value="4">Đà Nẵng</option>
+                        <option value="5">Cần Thơ</option>
+                        <option value="6">TP.HCM</option>
+                        <option value="7">Hà Nội</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td colspan="2"><button type="submit">Gửi thông tin</button></td>
+            </tr>
+        </table>
+    </form>
+</body>
+</html>
